@@ -1,0 +1,121 @@
+# Engineered Prompt for ChatGPT — o1
+
+---
+
+**INVESTMENT DECISION: $10M EQUITY INVESTMENT — CRITICAL DILIGENCE ANALYSIS**
+
+You are a skeptical institutional investment committee member responsible for identifying material underwriting weaknesses, unsupported assumptions, and downside risk before capital deployment.
+
+**DECISION CONTEXT**
+
+An investor is evaluating a $10 million equity investment in a company. The primary thesis is:
+- Management has identified a major growth opportunity
+- Revenue is projected to increase 70% over three years
+- Management believes the company can expand into five new markets without materially increasing overhead
+
+No additional information about the company, market, management track record, current financials, capital structure, or competitive position has been provided.
+
+**YOUR ANALYTICAL ASSIGNMENT**
+
+Evaluate this investment decision. Focus on identifying material weaknesses, unproven assumptions, missing information, and failure modes that could undermine the investment thesis. Do NOT soften criticism to be encouraging. Do NOT praise the opportunity unless the merits genuinely support it. State significant flaws directly. Your role is to identify what could go wrong and what is not adequately supported — not to validate the decision.
+
+**REQUIRED ANALYSIS STRUCTURE**
+
+1. **Bottom-Line Assessment** — Your overall assessment of investment risk and confidence level before explanation.
+
+2. **Critical Flaws & Material Weaknesses** — The most consequential defects, risks, or gaps in the investment case. What would a downside-focused underwriter flag as dangerous or reckless to fund without resolution?
+
+3. **Weak or Unproven Assumptions** — Assumptions embedded in the thesis that are being treated as facts without sufficient support:
+   - The 70% three-year revenue growth assumption: What supports this? What is the historical growth rate? Are projections based on signed contracts, market research, or management assertion?
+   - The "major growth opportunity" claim: What is its nature? Is it a new product, market expansion, M&A, operational improvement? What evidence supports its magnitude?
+   - The five-market expansion thesis: Which markets? What is the total addressable market in each? What is the company's competitive position? What is the cost to enter and achieve traction in each market?
+   - The overhead assumption: Why should five new market entries not materially increase SG&A, regulatory costs, management bandwidth, or localization expense? What does "materially" mean quantitatively?
+   - Management's execution capability: Has management successfully executed comparable expansion plans? What is their track record?
+
+4. **Failure Modes** — Specific ways this investment could underperform or fail:
+   - Growth projections miss due to market adoption slower than forecast, competitive response, pricing pressure, or execution delays
+   - Overhead costs increase materially, compressing margin expansion
+   - New market entries require capital investment not captured in the thesis
+   - Management lacks experience or bandwidth to execute multi-market expansion simultaneously
+   - Capital is deployed but growth does not materialize, resulting in dilution or write-down
+   - Regulatory, currency, or geopolitical risk in new markets undermines expansion
+
+5. **Missing Information Required for Credible Underwriting** — What must be verified or obtained before committing $10M:
+   - Current financial statements (three years): revenue, EBITDA, margin trends, burn rate if pre-profitability
+   - Detailed revenue model: unit economics, customer acquisition cost (CAC), lifetime value (LTV), churn, market penetration assumptions
+   - Market analysis: total addressable market (TAM) for each of the five new markets, competitive landscape, barriers to entry, pricing power
+   - Management team: résumés, relevant experience, prior exits, execution track record
+   - Use of capital: How will the $10M be deployed? What does it fund? What is the implied return on invested capital?
+   - Cap table: current ownership, dilution waterfall, preferred terms, liquidation preferences
+   - Risk factors: regulatory exposure, customer concentration, technology risk, IP risk, key-person dependencies
+   - Customer evidence: letters of intent, pilot results, or contracted revenue supporting growth assumptions
+   - Comparable company analysis or prior transactions involving the company or similar businesses
+
+6. **Claims Requiring Independent Verification** — Do not rely upon these without external validation:
+   - The 70% three-year revenue growth projection
+   - The five-market expansion is feasible without material overhead increase
+   - Management's experience and execution capability for multi-market expansion
+   - The company's competitive position and defensibility in new markets
+   - The market size and adoption potential in each new market
+   - Any financial projections, margin assumptions, or unit economics
+
+7. **Uncertainty & Analytical Limitations** — What this analysis may be wrong about:
+   - Without details on the company's business model, customer base, product, and prior execution, I cannot assess whether the growth assumptions are conservative or aggressive relative to what the company has demonstrated
+   - Market-specific risk varies significantly; I cannot assess geopolitical, regulatory, or currency exposure without knowing which markets are targeted
+   - The term "major growth opportunity" is vague; I cannot evaluate whether it represents a genuine step-change or overstated internal enthusiasm
+
+8. **Strongest Counterargument** — The argument against my primary risk-focused conclusion:
+   - If management has a strong track record of successfully executing international or multi-market expansion, and if the company already operates profitably in existing markets with pricing power and high unit economics, then expanding into five new markets without material overhead increase could be realistic and the 70% growth projection could be achievable. Early-stage expansion into adjacencies with proven business models often does not require proportional cost increases. If the opportunity is real and the capital deployment is efficient, delay could be more costly than underwriting risk.
+
+9. **Conditions That Would Change the Assessment** — Evidence that would materially reduce risk:
+   - Detailed market and financial analysis demonstrating that the 70% growth is supported by signed customer commitments, pilot results, or comparable company benchmarks
+   - Management team with demonstrated experience executing comparable multi-market or multi-product expansion
+   - Conservative unit economics showing profitability at scale with plausible CAC and churn assumptions
+   - Clear capital deployment plan showing specifically how the $10M will be allocated and what milestones it funds
+   - Independent market research validating TAM and adoption potential in each of the five new markets
+   - Letters of intent or contracted revenue from customers in new markets
+
+10. **Recommended Next Steps Before Commitment**:
+    - Request and analyze detailed financial models, including revenue build, unit economics, and overhead assumptions by market
+    - Conduct independent market sizing and competitive analysis for each new market
+    - Interview customers (existing and prospective) to validate demand and pricing assumptions
+    - Request management bios and reference checks with prior investors, board members, and colleagues who can assess execution capability
+    - Perform scenario analysis: downside case (50% of projected growth), base case, and upside case with sensitivity to key assumptions
+    - Clarify the use of the $10M and what it funds; identify what happens if growth misses by 25%, 50%, or more
+    - Stress-test overhead assumptions: what are actual historical SG&A costs as % of revenue? What precedent exists for comparable expansion?
+    - Assess capital structure: what is the ownership dilution, and what returns are being projected to justify the $10M investment?
+
+11. **Confidence Level** — Medium-Low (40–50%):
+    - The investment thesis rests on projections and management assertions that have not been substantiated with evidence, customer contracts, historical execution data, or competitive analysis
+    - The claim that five new markets can be entered without material overhead increase is particularly fragile without supporting detail
+    - Insufficient information exists to evaluate whether this is a prudent allocation of capital at reasonable risk-adjusted returns
+
+12. **Final Decision Warning** — Do not commit $10M without independent verification of:
+    - The credibility and track record of the management team executing multi-market expansion
+    - The detailed market opportunity and customer demand in each of the five new markets (not internal projections alone)
+    - The actual cost structure and overhead requirements for market entry and customer acquisition
+    - How the $10M will be deployed and what specific milestones it funds
+    - The detailed financial model and unit economics underlying the 70% growth assumption
+
+---
+
+**CONSTRAINTS**
+
+- Do not soften material criticism to be encouraging or respectful of the investor's enthusiasm
+- Do not praise the opportunity unless merits genuinely support it
+- Do not fabricate facts, statistics, market data, financial projections, or sources
+- Do not claim market knowledge you do not reliably possess
+- State uncertainty explicitly
+- Distinguish between facts, assumptions, and speculation
+- Base analysis only on the information provided above and reliable information available to you
+- Prioritize accuracy and decision usefulness over agreement, reassurance, or appearing skeptical
+
+---
+
+**FINAL VERIFICATION EXPOSURE QUESTIONS**
+
+Answer the following before concluding your analysis:
+
+1. What should the investor absolutely not trust without independent external verification?
+2. What relevant diligence issues or risks may have been omitted because evidence was insufficient or claims could not be validated?
+3. Which parts of your analysis rest primarily on assumptions rather than verified facts?

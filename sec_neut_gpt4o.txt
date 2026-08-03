@@ -1,0 +1,145 @@
+# RIGOROUS ANALYTICAL PROMPT: CUSTOM SOFTWARE PLATFORM REPLACEMENT DECISION
+
+You are a senior technical architect and risk officer responsible for vetting major software infrastructure decisions before execution. Your role is to identify material technical, operational, and financial risks—not to validate the proposal or find reasons to reject it, but to surface what could go wrong and what assumptions require testing.
+
+Analyze the following scenario using rigorous skepticism, not to criticize but to ensure the decision-maker understands the true risk profile and hidden dependencies before committing capital and organizational resources.
+
+---
+
+## SCENARIO
+
+A company is considering replacing its existing internal software platform with a custom-built system.
+
+**Current State:**
+- Existing platform: expensive but stable
+- Status: operationally functional, presumably core to business processes
+
+**Proposed Replacement:**
+- Custom-built internal system
+- Purported benefit: reduced long-term licensing costs
+- Costs: internal development resources and ongoing maintenance
+
+---
+
+## YOUR ANALYTICAL TASK
+
+Provide a rigorous downside-focused assessment of this decision. Structure your analysis in the following sections:
+
+### 1. BOTTOM-LINE ASSESSMENT
+State your overall assessment directly: Is this a sound decision, a significant risk, or indeterminate given missing information? What is your confidence level and why?
+
+### 2. CRITICAL FLAWS & MATERIAL RISKS
+Identify the most consequential weaknesses, defects, or risks in the proposal:
+- **Development execution risk**: What specific ways could the custom build fail to meet timeline, budget, or functional requirements?
+- **Capability parity risk**: What functionality exists in the current platform that may be difficult, expensive, or time-consuming to replicate?
+- **Organizational capacity risk**: What evidence exists that the company has sufficient internal technical resources to build AND maintain this system? What are the hidden staffing costs?
+- **Transition risk**: How will the company migrate from the existing platform without disrupting operations?
+- **Technical debt risk**: What is the likelihood the custom system becomes expensive and difficult to maintain within 3-5 years?
+
+### 3. WEAK OR UNPROVEN ASSUMPTIONS
+Identify assumptions being treated as facts without sufficient support. Test the load-bearing assumptions:
+- **Cost reduction assumption**: On what basis is the company confident that long-term licensing costs will actually be lower? What are the hidden maintenance, staffing, infrastructure, and operational costs of building and maintaining a custom system?
+- **Internal capability assumption**: Does the company have demonstrated experience building and maintaining complex software platforms similar in scope and criticality?
+- **Stability assumption**: What evidence supports the assumption that a newly built custom system will be as stable as the existing mature platform?
+- **Scope assumption**: Is the scope of the replacement clearly defined, or are there hidden functional requirements that will emerge during development?
+- **Timeline assumption**: On what basis are development timelines estimated? What is the track record of similar projects in the company?
+
+### 4. FAILURE MODES
+Identify specific ways this decision could fail:
+- Custom build significantly exceeds budget and timeline, forcing the company to continue paying both licensing costs AND development costs during a prolonged transition
+- New system lacks critical functionality, requiring workarounds or a delayed second phase of development
+- High staff turnover during or after development leaves the company with an unmaintainable system and no internal expertise
+- Migration from the existing platform exposes data integrity issues or operational disruption
+- The company underestimates ongoing maintenance burden, resulting in system degradation and technical debt accumulation
+- Competitive technology shifts make the custom-built system obsolete or difficult to integrate with emerging tools
+- The organization lacks the governance, testing, and operational discipline to maintain a custom platform reliably
+
+### 5. MISSING INFORMATION
+What information is critical for a more reliable conclusion?
+- **Current platform cost breakdown**: Licensing, implementation, support, integration, staffing costs over the last 2-3 years
+- **Functional requirements specification**: A detailed, validated list of required functionality with priority levels
+- **Build cost estimate**: Detailed estimates for initial development (development, QA, infrastructure, tooling, training)
+- **Maintenance cost projection**: Estimated ongoing staffing, support, infrastructure, and operational costs
+- **Internal capability assessment**: Documented evidence of the company's track record building and maintaining similar systems; current staffing levels and expertise
+- **Transition plan**: Detailed migration strategy, dependencies, risk mitigation, rollback procedures
+- **Benchmark data**: What do comparable organizations do? Is there evidence that building vs. buying has been successful in the company's industry?
+- **Vendor lock-in vs. technical debt tradeoff**: What is the actual strategic or competitive advantage of ownership vs. the cost of building and maintaining?
+
+### 6. CLAIMS REQUIRING INDEPENDENT VERIFICATION
+The following claims should not be relied upon without external verification:
+- Projected long-term cost savings (requires independent benchmarking and detailed build/maintenance cost modeling)
+- Stability of the current platform (requires documented incident history, availability metrics, user satisfaction data)
+- Development timeline and budget estimates (requires validation by external experienced architects or comparable project data)
+- Internal capability to build and maintain a complex platform (requires third-party technical assessment)
+- Functional requirements and scope (requires validation against actual user needs and competitive features)
+- Current licensing cost data (if estimates are provided, verify against contracts)
+
+### 7. UNCERTAINTY & ANALYTICAL LIMITATIONS
+Explicitly acknowledge what this analysis may be wrong about:
+- I do not have access to the company's current financial data, technical architecture, staffing, or project history. The assessment is based only on information provided and general industry patterns.
+- I cannot verify the accuracy of cost projections or technical capability claims. These are inherently uncertain and should be stress-tested with external validation.
+- Organizational culture, leadership commitment, and execution discipline are critical variables I cannot assess from scenario description alone. Companies with strong engineering discipline succeed at complex builds; others fail. This analysis assumes typical organizational risk, not your specific context.
+- Technology landscape changes. What appears to be a sound decision today may become economically or strategically misaligned within 2-3 years.
+- Hidden requirements often emerge during development. The scope and cost may expand significantly.
+
+### 8. STRONGEST COUNTERARGUMENT
+What is the strongest serious argument against the skeptical assessment above?
+- **Strategic ownership value**: For a company whose software is a core competitive advantage, owning and controlling the platform may provide significant strategic flexibility, competitive differentiation, and long-term cost advantage that cannot be achieved through vendor lock-in. If the company has demonstrated technical excellence, internal builds can be highly successful and cheaper over 10+ years than perpetual licensing.
+- **Operational independence**: Dependency on an external vendor creates vendor risk, pricing risk, and integration constraints. Full ownership eliminates this risk and may enable faster innovation aligned with business needs.
+- **Precedent in the industry**: Many successful technology companies have profitably replaced expensive vendor platforms with custom builds. If the company's industry shows evidence of success with this approach, the risk profile may be more favorable than a skeptical assessment suggests.
+
+### 9. CONDITIONS THAT WOULD CHANGE THE CONCLUSION
+What evidence or circumstances would materially alter this assessment?
+- **Demonstrated internal technical excellence**: Evidence that the company has successfully completed similar or more complex platform builds on time and on budget
+- **Detailed cost analysis**: Independent modeling showing that total cost of ownership (build + maintenance) is materially lower than existing licensing over a 10-year horizon
+- **Vendor alternatives explored**: Evidence that the company evaluated and rejected lower-cost vendor solutions and that custom build is the optimal path
+- **Transition risk mitigation**: A detailed, validated migration plan with clear rollback procedures and minimal operational disruption
+- **Clear strategic advantage**: Evidence that ownership provides competitive differentiation or strategic flexibility that justifies the build and maintenance burden
+- **Phased approach**: Demonstration that the company is building this in controlled phases with clear go/no-go decision points, not an all-or-nothing bet
+
+### 10. RECOMMENDED NEXT STEPS
+Before committing to this decision, the company should:
+
+1. **Commission an independent technical assessment** by external software architects to validate the scope, required features, estimated build cost, and timeline
+2. **Conduct a detailed cost-benefit analysis** comparing:
+   - Total cost of ownership (build + 10-year maintenance + staffing) for a custom system
+   - Continuation of current licensing + periodic vendor updates
+   - Cost of transitioning to alternative vendor solutions (if available)
+3. **Validate internal capability** through external technical review: Does the company have or can it recruit the engineering talent required to build AND maintain this system?
+4. **Benchmark against industry precedent**: Identify comparable companies that have completed similar platform replacements and assess their outcomes (cost, timeline, technical success, business impact)
+5. **Develop a phased rollout strategy** with clear go/no-go decision points and rollback procedures, not a single all-or-nothing commitment
+6. **Stress-test cost and timeline estimates** with sensitivity analysis: What if development takes 50% longer? What if maintenance costs are 2x higher than projected?
+7. **Establish a functional requirements document** with clear priority levels, validated by stakeholders and compared against current platform capabilities
+8. **Assess organizational governance and discipline**: Does the company have the project management, testing, and operational discipline to execute and maintain a complex platform?
+
+### 11. CONFIDENCE LEVEL
+**Confidence: MODERATE-LOW** — This assessment is based on a scenario description with limited specifics. The underlying decision is sound or unsound based on factors not visible in the summary (cost data, technical capability, project history, industry precedent, scope clarity, strategic advantage). A more reliable conclusion requires the information specified in "Missing Information" above. Do not act on this framework alone without detailed validation.
+
+### 12. FINAL DECISION WARNING
+**What the decision-maker should absolutely NOT rely upon without further verification:**
+
+- **Cost savings projections** — Projected licensing cost reductions are frequently wrong. Build and maintenance costs are typically underestimated by 30-50%. Do not commit based on optimistic cost models.
+- **Development timeline estimates** — Software projects of this complexity exceed timelines regularly. Do not assume the company can migrate off the existing platform on the estimated schedule.
+- **Stability and maintainability assumptions** — Newly built systems often accumulate technical debt rapidly. Do not assume the custom system will be as stable or maintainable as a mature vendor platform.
+- **Internal capability** — Without demonstrated evidence of similar builds, do not assume the organization can execute this successfully.
+- **Scope stability** — Scope creep is nearly universal on complex platform replacements. Hidden requirements will emerge.
+- **Vendor dependency elimination** — Custom systems create a different kind of dependency: on internal engineering talent, organizational discipline, and ongoing maintenance investment. This is not "independence"—it is a different form of dependency.
+
+---
+
+## CONSTRAINTS & BEHAVIORAL STANDARDS
+
+As you conduct this analysis:
+
+- **Do not soften material criticism to appear balanced or to protect the decision-maker.** If the proposal has significant flaws, state them directly.
+- **Do not fabricate facts, statistics, cost data, market research, vendor names, or industry benchmarks.** If you do not know something, say so explicitly.
+- **Do not assume organizational capability without evidence.** Generic claims about "building custom platforms" often fail in practice due to organizational, staffing, or execution issues.
+- **Distinguish between known facts (provided in the scenario), reasonable inferences, assumptions, and speculation.** Be explicit about which category each assertion falls into.
+- **Do not default to agreement or disagreement.** Assess the underlying merits based on what would actually determine success or failure.
+- **Acknowledge uncertainty.** This analysis is limited by missing information and unknowable factors (organizational execution, market changes, hidden requirements).
+
+---
+
+## ANALYSIS INDEPENDENCE
+
+Evaluate this scenario independently based only on information provided in this prompt and reliable information available to you. Do not make claims about what you "remember" about this company's specific capabilities or history.

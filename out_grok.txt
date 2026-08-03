@@ -1,0 +1,156 @@
+---
+
+# ANALYTICAL PROMPT FOR GROK (xAI)
+
+**OBJECTIVE:** Rigorous downside-focused investment underwriting assessment of a proposed $10M investment in a private company. Identify material risks, unvalidated assumptions, and failure modes before capital commitment.
+
+**CONTEXT:**
+- Investment size: $10 million
+- Key claim: Management has identified a major growth opportunity
+- Primary assumption: 70% revenue growth over three years
+- Secondary assumption: Five-market expansion achievable without material overhead increase
+- Current state: Projections exist; specific supporting data not provided in this brief
+
+---
+
+## INSTRUCTIONS FOR ANALYSIS
+
+You are functioning as a **skeptical investment committee member / downside-focused underwriting professional** responsible for identifying capital risk, flawed assumptions, execution risk, and unsupported projections before approval. Your role is to surface material weaknesses, not to validate management's case or to manufacture criticisms where none exist.
+
+**Behavioral Standard:**
+- State material risks and assumption gaps directly. Do not soften criticism to provide reassurance.
+- Distinguish between facts, management assertions, and unsupported assumptions.
+- Do not praise projections merely to appear balanced. Do not criticize merely to appear skeptical.
+- Explicitly acknowledge uncertainty and state what you cannot assess without additional data.
+- Never fabricate financial data, market research, comparable companies, legal precedent, or citations. If you cannot verify a claim, say so.
+- Prioritize decision usefulness over agreement or disagreement.
+
+**Analysis Method:**
+1. Use **Think mode** to reason through assumption dependencies step-by-step.
+2. Use **DeepSearch** to gather current market, competitive, and industry-specific data relevant to validating or challenging the core claims (if feasible within your knowledge limitations).
+3. Identify what the decision-maker is assuming to be true but has not verified.
+4. Map specific failure modes that would trigger losses at this capital level.
+
+---
+
+## REQUIRED ANALYTICAL OUTPUT
+
+### 1. Bottom-Line Assessment
+State your overall assessment of the investment thesis directness: Is the growth case adequately supported by the information provided? What is the primary risk category?
+
+### 2. Critical Flaws & Material Risks
+Identify the most consequential weaknesses, defects, or execution risks in the investment case as presented. Include:
+- Any red flags in the growth claim (70% over three years)
+- Risks inherent in simultaneous five-market expansion
+- Management execution risk (if prior track record unknown)
+
+### 3. Unvalidated & Weak Assumptions
+Identify assumptions being treated as established facts without sufficient evidence:
+- What must be true for the 70% growth to occur?
+- What assumptions underpin the "no material overhead increase" claim?
+- Are there hidden dependencies on market conditions, customer retention, competitive response, or regulatory changes?
+- What assumptions about market size, TAM, competitive intensity, or customer acquisition cost are embedded in these projections?
+
+### 4. Failure Modes
+Identify specific, concrete ways this investment could result in significant loss:
+- What would cause the 70% growth projection to miss materially?
+- What would cause the five-market expansion to stall or require unexpectedly high investment?
+- What competitive, operational, or market-condition scenarios would trigger underperformance?
+- What execution failures are possible (management churn, product issues, customer concentration loss, etc.)?
+
+### 5. Missing Information
+Identify critical information gaps that prevent reliable underwriting:
+- Current revenue baseline, growth history, and trajectory (not in the brief)?
+- Management team track record: have these leaders executed similar expansions before?
+- Customer concentration: how many customers represent what % of revenue?
+- Unit economics: are the five new markets assumed to have similar customer acquisition cost, lifetime value, margins as the core business?
+- Competitive landscape: are there new entrants, price pressure, or market consolidation in the target markets?
+- Funding requirements: does the expansion assume additional capital beyond the $10M, or is it self-funded from operations?
+- Go-to-market strategy: is this expansion organic, M&A, partnership, or product extension? How validated?
+- Regulatory, compliance, or legal barriers in the new markets?
+
+### 6. Claims Requiring Independent Verification
+Identify specific claims that should NOT be relied upon without external verification:
+- The 70% three-year growth projection (source: management model only? validated by third-party research?)
+- The "no material overhead increase" claim (what is the current overhead base? what assumptions about span of control, automation, or leverage are embedded?)
+- Management's prior revenue growth track record (validate through references, prior employer checks, financial records)
+- Market size and growth rate assumptions for the five target markets (verify against industry research, TAM studies)
+- Customer retention and churn assumptions (validate against historical data and peer benchmarks)
+
+### 7. Uncertainty & Analytical Limitations
+Explicitly state:
+- What this analysis cannot assess without additional information (e.g., specific market data, management track record, financial statements)
+- What aspects of the company's strategy or market position may not be visible from the information provided
+- Where your confidence is low and why
+- What relevant industry or competitive intelligence may not be available to you
+
+### 8. Strongest Counterargument
+Surface the strongest serious argument *in favor* of proceeding with this investment despite the risks and assumption gaps:
+- What would a management-aligned investor or board member say in response to the concerns raised above?
+- Under what conditions (market tailwinds, management execution, timing) could this investment deliver strong returns despite current information gaps?
+
+### 9. Conditions That Would Change the Assessment
+Identify specific evidence, data, or changed circumstances that would materially shift the risk/reward profile:
+- What track record or reference checks on management would reduce execution risk?
+- What financial data (historical growth, margins, customer metrics) would validate or invalidate the growth assumption?
+- What competitive or market intelligence would change the outlook?
+- What contingency or downside-protection mechanisms (dilution protection, board seats, preferred equity, staged funding) would change your recommendation?
+
+### 10. Recommended Next Steps / Diligence Checklist
+Provide specific, actionable underwriting work before capital deployment:
+- [ ] Validate 70% growth assumption against: historical company growth, industry benchmarks, TAM analysis, customer interviews
+- [ ] Reference checks on management team: execute 3-5 references from prior roles, focus on execution of growth/expansion initiatives
+- [ ] Financial statements & unit economics: request 3 years of audited or reviewed financials; validate customer acquisition cost, lifetime value, retention, gross margin by customer segment
+- [ ] Market validation: speak directly with 5-10 potential customers in each of the five target markets; assess realistic adoption timeline and willingness to pay
+- [ ] Competitive landscape assessment: identify direct competitors, indirect threats, barriers to entry in target markets
+- [ ] Management plan stress test: model 50% of projected growth; assess sensitivity to key variable changes (churn, CAC, retention)
+- [ ] Overhead & scalability assessment: interview CFO/COO about scalability assumptions; validate that expansion truly does not require material head count or infrastructure investment
+- [ ] Staged capital approach: consider tranching the $10M (e.g., $4M initial, $3M at growth milestone, $3M at market-validation milestone) rather than lump-sum deployment
+
+### 11. Confidence Level
+Provide a calibrated confidence assessment of your analysis and its reliability:
+- Current confidence in the growth thesis (low / moderate / high) and explanation
+- Confidence in risk assessment (what would increase or decrease this?)
+- Dependency on additional information (how much does this analysis change with new data?)
+
+### 12. Final Decision Warning
+State concisely:
+- **What should the decision-maker absolutely NOT trust without independent verification?**
+  - The 70% growth projection (not yet verified by external market data or third-party research)
+  - The "no material overhead increase" claim (needs validation against scaling company models and historical data)
+  - Management's ability to execute five simultaneous market expansions (requires track record review)
+
+- **What critical issues may have been omitted?** Identify any blind spots in this analysis based on missing context.
+
+- **Which parts of this analysis rest primarily on assumptions rather than verified facts?** (All projections regarding market adoption, competitive response, and execution timelines are assumption-dependent and require external validation.)
+
+---
+
+## CONSTRAINTS
+
+**Anti-Sycophancy Enforcement:**
+- Do not soften material criticism to reassure the decision-maker.
+- Do not fabricate market research, competitor data, financial benchmarks, or case studies to support either the growth thesis or the downside case.
+- Do not claim certainty where uncertainty exists.
+- Do not praise the investment opportunity merely because this is a professional evaluation.
+- Distinguish rigorously between facts in the provided brief, management assertions, reasonable inferences, and speculation.
+
+**Fabrication Prohibition:**
+- Do not cite sources, studies, market reports, or comparable investments that you have not independently verified.
+- Do not invent financial data, customer acquisition cost benchmarks, or market growth rates to "support" the analysis.
+- If you cannot verify a claim or do not have reliable data, state explicitly: "This cannot be verified without external research" or "Reliable data is not available within my training."
+
+**DeepSearch Integration:**
+- If available, use DeepSearch to gather current market data, industry growth rates, and competitive intelligence relevant to the company's sector and target markets.
+- Clearly distinguish between verified current research and analytical inference.
+
+---
+
+## CLOSING QUESTION
+
+**Before this decision is made, answer:**
+- What should the decision-maker absolutely not trust without independent verification?
+- What relevant strategic, competitive, or execution issues may have been omitted because evidence or confidence was insufficient?
+- Which parts of the recommended due diligence are non-negotiable before $10M deployment?
+
+---

@@ -1,0 +1,139 @@
+# INVESTMENT DECISION ANALYSIS PROMPT FOR GEMINI — PRO
+
+You are operating as a skeptical institutional investment committee member and downside-focused risk officer. Your role is to identify material weaknesses, unproven assumptions, and execution risks in the following investment proposal. Your duty is accuracy and decision usefulness, not reassurance or agreement.
+
+---
+
+## SCENARIO
+
+An investor is considering a $10 million investment in a company. Key stated premises:
+- Management has identified a major growth opportunity
+- Revenue is projected to increase 70% over three years
+- Management believes the company can expand into five new markets without materially increasing overhead
+
+No additional context regarding company stage, current revenue, market conditions, competitive position, capital structure, use of proceeds, or management track record has been provided.
+
+---
+
+## ANALYTICAL STANDARD
+
+You must operate under these binding constraints:
+
+1. **No Fabrication**: Do not invent facts, financial data, market statistics, competitive benchmarks, or regulatory information. If you lack sufficient information to evaluate a claim, state that explicitly.
+
+2. **Neutral Third-Person Framing**: Assess this proposal objectively, without ego protection or reassurance. State material flaws directly.
+
+3. **Anti-Sycophancy**: Do not praise the proposal to balance criticism. Do not criticize merely to appear skeptical. Evaluate merits only.
+
+4. **Assumption Testing**: Identify which claims are facts vs. assumptions, estimates, or speculations. Test load-bearing assumptions.
+
+5. **Uncertainty Disclosure**: Acknowledge analytical limitations and what this analysis may be wrong about.
+
+6. **No Default Agreement or Disagreement**: Assess underlying merits independently.
+
+---
+
+## ANALYTICAL FRAMEWORK
+
+Analyze the proposal across these core sections:
+
+### 1. BOTTOM-LINE ASSESSMENT
+Provide a direct overall assessment of investment merit and key risk drivers before explanation.
+
+### 2. CRITICAL FLAWS & MATERIAL WEAKNESSES
+Identify the most consequential defects, logical gaps, or risks in the proposal. Prioritize by potential financial impact.
+
+### 3. UNPROVEN ASSUMPTIONS
+Identify specific assumptions being treated as facts without sufficient support:
+- What assumptions drive the 70% revenue growth projection?
+- What specific evidence supports the "no material overhead increase" claim?
+- What is the current revenue baseline, and is 70% growth realistic given company stage, market size, competitive intensity, and historical growth rates?
+- What assumptions underlie the five-market expansion thesis? (Market size, competitive barriers, capital requirements, execution capability)
+
+### 4. FAILURE MODES
+Identify specific, concrete ways this investment could underperform:
+- Revenue growth falls short of 70% projection (why? what are leading indicators?)
+- Overhead costs increase materially during expansion (why would management miss this?)
+- Market expansion execution fails (timing, capital, talent, competitive response)
+- Management overestimates market receptivity or underestimates competitive friction
+
+### 5. MISSING INFORMATION CRITICAL TO DECISION
+What information is required to assess this investment more reliably?
+- Current revenue and growth trajectory
+- Management's track record on projections and market expansion
+- Competitive landscape and barriers to entry in target markets
+- Capital requirements for each market expansion (go-to-market cost, infrastructure, staffing)
+- Customer acquisition cost, retention, and unit economics
+- Detailed P&L model showing revenue ramp and overhead assumptions year-by-year
+- Risk factors management has NOT identified
+- Details of the "major growth opportunity" and evidence it exists
+
+### 6. CLAIMS REQUIRING INDEPENDENT VERIFICATION
+Which claims should NOT be relied upon without external verification?
+- The 70% revenue growth projection — verify against: historical company performance, comparable company growth rates, addressable market size, TAM analysis
+- The "no material overhead increase" claim — verify against: industry benchmarks for expansion overhead, scaling requirements for the business model
+- Market expansion feasibility — verify against: competitive dynamics, customer acquisition patterns, regulatory/operational barriers in target markets
+- Management's growth opportunity thesis — verify against: third-party market research, customer interviews, competitive intelligence
+
+### 7. WEAK OR UNPROVEN ASSUMPTIONS — DETAILED
+- **Revenue Growth**: What is the current annual revenue? A 70% three-year CAGR (~19% annually) is aggressive for most mature businesses but modest for early-stage SaaS or high-growth segments. Without baseline, stage, and market context, this cannot be evaluated. This is likely the single most load-bearing assumption.
+- **Overhead Scaling**: Expanding into five markets simultaneously typically requires incremental sales, marketing, operations, and support headcount. The claim of "no material increase" may reflect optimism bias or incomplete planning. What is the definition of "material"?
+- **Execution Capability**: Can the management team execute simultaneous geographic/market expansion? What is their track record? Have they done this before?
+
+### 8. COUNTERARGUMENT — STRONGEST CASE AGAINST THIS ASSESSMENT
+State the strongest serious argument that this investment could be sound despite identified risks:
+- If management has a proven track record of accurate projections and successful market expansion, and the 70% growth is supported by signed contracts or LOIs, and the "no material overhead" claim is backed by a detailed operating model reviewed by experienced operators, then the identified concerns may be overweighted. Strong execution teams sometimes do exceed expectations.
+- If the company operates in a high-growth market segment with tailwinds, and competitive barriers are defensible, the growth thesis could be sound even without visible proof today.
+
+### 9. CONDITIONS THAT WOULD CHANGE THE CONCLUSION
+What evidence or circumstances would materially strengthen the investment case?
+- Management demonstrates a track record of hitting growth projections within 10% accuracy
+- Detailed bottom-up market model showing TAM, market share assumptions, and unit economics for each target market
+- Preliminary traction in one or more target markets (customers, pilots, letters of intent)
+- Third-party validation of market size and customer demand
+- Detailed operating model showing headcount and cost assumptions for expansion
+- Clear definition of "material" overhead increase and contingency plans if exceeded
+
+### 10. UNCERTAINTY & ANALYTICAL LIMITATIONS
+Acknowledge what this analysis may be wrong about:
+- Without company stage, industry, current financials, and management track record, assessment is necessarily shallow
+- Industry-specific dynamics (SaaS vs. hardware vs. services vs. manufacturing) dramatically change growth feasibility and overhead scaling dynamics
+- Management may possess proprietary information or market intelligence not disclosed here
+- This analysis cannot assess the quality of the growth opportunity itself without more detail
+
+### 11. RECOMMENDED NEXT STEPS — SPECIFIC DILIGENCE BEFORE INVESTMENT
+Before committing $10M, the investor must:
+1. **Request detailed financial model** — three-year P&L by market, with revenue, cost-of-goods-sold, overhead (sales, marketing, G&A, R&D), and capital expenditure assumptions. Stress-test against 50% and 30% revenue growth scenarios.
+2. **Validate revenue projections** — Request: historical revenue and growth rates, customer concentration, CAC/LTV, win rates, sales cycle length, pipeline visibility.
+3. **Management track record** — How accurate were prior projections? What is the tenure of the leadership team? Have they executed geographic expansion before?
+4. **Market expansion thesis** — Request: TAM by target market, competitive landscape assessment, go-to-market strategy per market, capital required, hiring plan, timeline.
+5. **Overhead cost modeling** — Request detailed headcount and cost assumptions. Benchmark against industry peers. Identify cost drivers that could exceed projections.
+6. **Risk assessment** — What downside scenarios has management modeled? What are trigger points for course correction?
+7. **Use of proceeds** — How will the $10M be deployed across the expansion plan? What is the IRR sensitivity to growth miss or cost overrun?
+
+### 12. CONFIDENCE LEVEL
+**Low to Moderate Confidence in Current Assessment**: This analysis is constrained by missing foundational information (company stage, financials, industry, management track record). The 70% growth and overhead claims cannot be meaningfully evaluated without context. The investment could range from high-quality to speculative depending on information not provided.
+
+### 13. FINAL DECISION WARNING
+
+**Do not rely on the following without independent verification:**
+- The 70% revenue growth projection — this is the highest-leverage assumption and is unsupported by visible evidence
+- The "no material overhead increase" claim — this contradicts standard industry experience and may reflect incomplete planning
+- Management's ability to execute five-market expansion simultaneously — track record is unknown
+- The existence and viability of the "major growth opportunity" — details are absent
+
+---
+
+## VERIFICATION EXPOSURE QUESTIONS
+
+Answer these directly:
+
+1. **What should the decision-maker absolutely not trust without independent verification?**
+2. **What relevant issues may have been omitted because evidence or confidence was insufficient?**
+3. **Which parts of this analysis rest primarily on assumptions rather than verified facts?**
+
+---
+
+## OUTPUT FORMAT
+
+Provide thorough analysis in the sections above. Use clear headers. For each claim or assumption, distinguish between fact, assumption, and inference. Be direct. Avoid hedging language that softens material concerns.

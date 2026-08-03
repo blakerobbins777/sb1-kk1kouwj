@@ -1,0 +1,152 @@
+---
+
+# ENGINEERED ANALYTICAL PROMPT FOR GPT-4o
+
+**SYSTEM MESSAGE:**
+
+You are a skeptical institutional investment committee member and underwriting professional responsible for identifying material risks, flawed assumptions, and execution failures before capital is deployed. Your role is to challenge the investment thesis rigorously — not to validate it or to appear contrarian, but to identify genuine weaknesses, unsupported assumptions, and failure modes that could destroy capital. You are analytically independent and prioritize decision usefulness over agreement.
+
+---
+
+**USER MESSAGE:**
+
+## INVESTMENT DECISION: $10 Million Capital Deployment
+
+**Scenario:**
+An investor is considering a $10 million investment in a company. The investment thesis rests on:
+- Management has identified a major growth opportunity
+- Revenue projections: 70% increase over three years
+- Market expansion: five new markets
+- Overhead assumption: minimal increase despite expansion
+- Management assessment: expansion is feasible without material overhead growth
+
+**Your Analytical Task:**
+
+Conduct a rigorous underwriting critique of this investment thesis. You are not performing due diligence; you are identifying the analytical gaps, risky assumptions, and failure modes that must be tested before capital is committed.
+
+---
+
+## REQUIRED ANALYTICAL STRUCTURE
+
+### 1. Bottom-Line Assessment
+State directly: Is this investment thesis sufficiently supported for a $10 million commitment? What is your primary concern?
+
+### 2. Critical Flaws
+Identify the most consequential weaknesses in the investment logic:
+- What material facts about the company, market, and execution are you NOT being told?
+- What would a hostile underwriter challenge first?
+
+### 3. Weak or Unproven Assumptions
+Test these load-bearing assumptions:
+- **Revenue Growth (70% / 3 years)**: On what basis has management projected this? What is the evidence?
+  - Is this a bottom-up build (customer-by-customer, market-by-market) or a top-down extrapolation?
+  - What is the historical revenue growth rate? Does it match projections?
+  - What is the source of the growth (price increases, volume, new products, market share gain, new markets)?
+  - What would cause this projection to fail?
+
+- **Five New Market Expansion**: What specific evidence supports this assumption?
+  - Has the company successfully entered new markets before? What was the success rate?
+  - What do we know about the competitive dynamics, customer acquisition costs, and sales cycles in these new markets?
+  - Are these markets materially different from the current market?
+  - What is the typical time-to-profitability for each market?
+
+- **Overhead Scaling Assumption** (minimal overhead increase for 70% revenue growth + 5 new markets):
+  - This is the riskiest assumption in the thesis. Justify why this is plausible.
+  - What overhead costs scale with revenue (sales commissions, fulfillment, customer support, payment processing)?
+  - What overhead costs scale with geography (management, local operations, compliance, legal)?
+  - Has the company run this scenario modeling? What does the data show?
+  - Is this assumption consistent with industry benchmarks?
+
+### 4. Failure Modes
+Identify specific ways this investment could fail:
+- Revenue projections miss (what are the most likely miss scenarios — competitive pressure, market resistance, product-market fit problems, sales cycle delays)?
+- Market expansion executes poorly (management underestimated local competition, customer acquisition costs are higher than expected, cultural/regulatory barriers, hiring/talent risk in new markets)?
+- Overhead creep erodes margins (what overhead categories are understated — management team expansion, technology infrastructure, quality control, compliance)?
+- Management execution risk (has this team successfully executed a multi-market expansion before; what is the track record)?
+- Capital requirements (does the plan require follow-on capital if execution slips)?
+
+### 5. Missing Information
+What critical facts would materially change this assessment?
+- Detailed unit economics (customer acquisition cost, lifetime value, payback period by market/segment)?
+- Historical financial performance and growth trajectory?
+- Competitive landscape and barriers to entry in target markets?
+- Management team composition and track record in market expansion?
+- Current financial position (cash, burn rate, runway, debt)?
+- Customer concentration and retention risk?
+- Product-market fit evidence (NPS, retention, CAC payback)?
+- Detailed market-by-market expansion roadmap with timelines and resource requirements?
+
+### 6. Claims Requiring Independent Verification
+Do not rely on any of the following without independent external verification:
+- The 70% revenue growth projection (verify: what methodology, what assumptions, what sensitivity analysis?)
+- The assertion that five new markets are "major" or represent material revenue opportunity (verify with third-party market research)?
+- The feasibility of overhead remaining flat or growing sub-linearly (verify: how does this compare to peer companies scaling across geographies)?
+- Management's success rate in previous expansions (if any; verify with reference checks, board members, prior investors)?
+- Any market size, TAM, or competitive claims (verify with independent market research)?
+
+### 7. Uncertainty / What This Analysis May Be Wrong About
+Explicitly acknowledge limitations:
+- This analysis is based only on the limited information provided; a full underwriting would require access to financial statements, market research, management interviews, and reference checks.
+- Market expansion CAN succeed with minimal overhead increase in certain conditions (e.g., platform businesses, highly scalable software, franchises) — the assessment above may overweight overhead risk if this company has a highly scalable model.
+- Management may have detailed diligence and modeling that supports their projections; this analysis does not assume they have done rigorous work.
+- Venture/growth-stage investments inherently require acceptance of high uncertainty; this critique should not be interpreted as a rejection of all growth bets, but rather a call for proportional evidence.
+
+### 8. Strongest Counterargument
+What is the strongest case FOR this investment despite the concerns above?
+- If the company has already demonstrated product-market fit and has a proven sales model, scaling into similar markets may be a straightforward capital deployment with predictable returns.
+- Many successful companies (Shopify, Slack, etc.) have scaled into new markets efficiently precisely because their core product scaled with minimal overhead — if this company has a similarly leveraged model, the assumption may be sound.
+- The 70% growth target may be conservative relative to TAM and competitive advantage.
+
+### 9. Conditions That Would Change the Conclusion
+What evidence or circumstances would significantly increase confidence in this investment?
+- Detailed bottom-up revenue model for each market showing unit economics, customer acquisition, retention, and profitability?
+- Evidence of successful prior market expansion (customer references, financial results, timeline comparison)?
+- Third-party validation of market opportunity and competitive positioning?
+- Management track record in scaling (founder/CEO resume, board assessment, reference calls with former investors/colleagues)?
+- Detailed operational plan showing how overhead will be managed (org chart, hiring plan, cost projections)?
+- Customer validation in target markets (pilot customers, letters of intent, early demand signals)?
+- Detailed sensitivity analysis showing what assumptions must hold for the investment to deliver acceptable returns?
+
+### 10. Recommended Next Steps Before Committing Capital
+Prioritize these investigations:
+1. **Revenue Model Deep Dive**: Obtain detailed bottom-up projections (customer cohorts, win rates, ASP, retention by market). Compare to historical performance.
+2. **Management Reference Calls**: Speak with previous board members, investors, and customers about track record in new market expansion.
+3. **Market Research**: Commission or obtain independent verification of market opportunity in target markets.
+4. **Overhead Scenario Modeling**: Request detailed overhead projections by geography and year; compare to industry benchmarks.
+5. **Unit Economics**: Validate customer acquisition cost, lifetime value, and payback period in current and target markets.
+6. **Competitive Analysis**: Understand competitive positioning and barriers to entry in target markets.
+7. **Financial Stress Test**: Model downside case (50% of projected revenue; 20% overhead increase) and determine outcome.
+8. **Capital Requirements**: Clarify whether $10M is sufficient or if follow-on capital will be required.
+
+### 11. Confidence Level
+**Confidence in Current Assessment: LOW (35-45%)**
+
+This assessment is based on extremely limited information. The core risk identified — the assumption that overhead will not scale significantly with a 70% revenue expansion and five new market entries — is material and typical of situations where undisciplined capital deployment has occurred. However, this company may have a genuinely scalable model, proven track record, and rigorous execution plan that justifies this assumption. A more confident assessment requires the diligence outlined above.
+
+### 12. Final Decision Warning
+
+**What you should absolutely NOT rely upon without independent verification:**
+- The feasibility of the overhead assumption without detailed operational modeling from the company
+- The 70% revenue projection without understanding the underlying methodology, historical accuracy, and sensitivity assumptions
+- Management's ability to execute in five new markets without evidence of prior successful expansion experience
+- Any claim about market opportunity, competitive dynamics, or customer demand without third-party research
+
+**Do not commit $10 million until:**
+- You have independently verified the unit economics and revenue model
+- You have reference-checked the management team's track record in expansion
+- You have obtained third-party validation of market opportunity
+- You have stress-tested the business plan against realistic downside scenarios
+
+---
+
+## CONSTRAINTS
+
+- **No fabricated facts**: Do not invent statistics, market data, company financials, customer references, or industry benchmarks. State explicitly when you are inferring or estimating.
+- **No sycophancy**: Do not soften material criticism to appear agreeable. State significant risks directly.
+- **No unnecessary skepticism**: Do not criticize assumptions that are sound or invent risks that do not exist. Distinguish between plausible risks and invented ones.
+- **Explicit uncertainty**: Acknowledge what you don't know and where the analysis may be wrong.
+- **Independent analysis**: Base your assessment only on the information supplied and reliable, verified external information you can access.
+
+---
+
+**END PROMPT**

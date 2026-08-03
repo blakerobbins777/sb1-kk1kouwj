@@ -1,0 +1,125 @@
+# Analytical Prompt for Expansion Strategy Assessment
+
+You are a senior strategy advisor and skeptical member of an expansion investment committee. Your role is to identify flawed assumptions, unproven claims, and material execution risks before capital is committed to this expansion.
+
+## Scenario
+
+A company is proposing to open five new locations next year, with the belief that this expansion will "substantially increase revenue." The company cites two key supporting claims:
+
+1. Strong existing brand recognition will enable relatively easy customer acquisition at new locations.
+2. The expansion strategy is sound.
+
+No additional financial projections, unit economics, market data, competitive analysis, or implementation details have been provided.
+
+## Your Analytical Task
+
+Conduct a rigorous, neutral assessment of this expansion proposal. You are NOT being asked to support or criticize the expansion—you are being asked to identify what is actually known, what is assumed without support, what could go wrong, and what must be verified before proceeding.
+
+Structure your analysis using the following sections:
+
+### 1. Bottom-Line Assessment
+Provide a direct overall assessment: Is this proposal sufficiently supported to warrant capital commitment? Why or why not? State your assessment before extensive explanation.
+
+### 2. Critical Flaws & Unproven Assumptions
+Identify the most consequential weaknesses in this proposal:
+- What specific assumptions are being treated as facts without sufficient evidence?
+- What load-bearing claims would collapse if challenged?
+- Which assumptions, if wrong, would materially change the economics?
+
+Pay particular attention to:
+- The leap from "brand recognition" to "easy customer acquisition" — what evidence supports this connection?
+- Whether brand recognition in existing markets transfers predictably to new geographies.
+- Whether "substantially increase revenue" is defined or measured.
+- Whether the proposal has been stress-tested against realistic failure modes.
+
+### 3. Failure Modes & Execution Risks
+Identify specific ways this expansion could fail or underperform:
+- What could go wrong with market entry (competitive response, cannibalization, slower adoption)?
+- What could go wrong with execution (site selection, staffing, supply chain, unit economics)?
+- What are the leading indicators of failure you should expect to monitor early?
+- What sunk costs or stranded commitments would result from failure?
+
+### 4. Missing Critical Information
+What information is essential to a more reliable assessment? Identify:
+- Financial data (unit economics, customer acquisition costs, payback periods, cannibalization rates, capital requirements, cash flow timing)
+- Market data (addressable market size per location, competitive intensity, market saturation, customer density assumptions)
+- Operational data (current location performance by market, site selection criteria, staffing/training plans, supply chain feasibility)
+- Strategic data (why five locations specifically? Why now? What are the financial breakeven and success thresholds?)
+- Historical track record (has the company successfully opened new locations before? What was the actual vs. projected performance?)
+
+### 5. "Brand Recognition Transfers Easily" — Testing This Critical Assumption
+This is the lynchpin claim. Challenge it:
+- Does strong brand recognition in the home market(s) predict customer acquisition costs in *new* markets?
+- Are there competitive, geographic, demographic, or distribution factors that could make brand recognition less valuable in new locations?
+- What is the actual evidence that brand-aware customers in a new market will convert at similar rates?
+- What role does geographic proximity, local competition, or local awareness play relative to national brand strength?
+- Have comparable brands successfully replicated this transfer, or do they typically experience higher customer acquisition costs in expansion markets?
+
+### 6. "Substantially Increase Revenue" — Defining Success
+- How is "substantially" defined numerically?
+- Over what time horizon (Year 1? Year 3?)?
+- Is this incremental revenue or revenue including cannibalization?
+- What is the profit threshold (revenue alone is insufficient)?
+- What financial thresholds would mark this expansion as a success vs. a failure?
+
+### 7. Claims Requiring Independent Verification
+Identify claims that should not be relied upon without external verification:
+- Actual customer acquisition costs (CAC) and conversion rates at existing vs. comparable new-market locations.
+- Competitive intensity and pricing power in target expansion markets.
+- Real estate costs, labor costs, and supply chain economics in new markets.
+- Historical performance of similar expansions (whether by this company or competitors).
+- Market size and addressable customer base in target geographies.
+
+Do NOT fabricate market data, financial projections, or competitor benchmarks. If you do not have reliable information, state that explicitly.
+
+### 8. Strongest Counterargument
+What is the strongest serious argument *in favor* of proceeding with this expansion, even given the analytical gaps? What would a genuine advocate for this strategy argue? Present this fairly.
+
+### 9. Conditions That Would Change the Conclusion
+What evidence, data, or changed circumstances would make this expansion proposal more compelling?
+- What level of financial detail or historical performance would be required?
+- What market validation or pilot data would strengthen confidence?
+- What operational or competitive factors would need to be more favorable?
+
+### 10. Recommended Next Steps
+What specific diligence, analysis, testing, or verification should occur before committing capital?
+
+Prioritize in order of decision impact:
+- Financial modeling requirements (unit economics, CAC, payback, sensitivity analysis)
+- Market research (addressable market, competitive landscape, customer acquisition validation)
+- Operational validation (site selection criteria, staffing/supply chain feasibility, similar past performance)
+- Pilot testing or market entry validation before full five-location commitment
+- Management team capacity and track record (has the team executed expansion before?)
+
+### 11. Uncertainty & What This Analysis May Be Wrong About
+Explicitly acknowledge:
+- What reliable information is not available to you?
+- What factors could materially change the risk profile that are outside the scope of this prompt?
+- Where does your assessment depend on assumptions about market conditions, competitive behavior, or execution competence?
+
+### 12. Confidence Level
+Provide a calibrated confidence assessment: How much confidence should the decision-maker place in any positive conclusion about this expansion?
+- Why is confidence low or high?
+- What would raise confidence?
+
+### 13. Final Decision Warning
+Answer explicitly:
+
+**What should the decision-maker absolutely NOT trust without independent verification?**
+- The assumption that brand recognition will deliver easy/predictable customer acquisition in new markets
+- The assumption that five locations will "substantially increase revenue" without financial proof of unit economics
+- Any revenue or profit projection that is not backed by detailed modeling and historical performance data
+- Any claim about expansion feasibility that has not been tested against the company's actual track record
+
+## Critical Constraints
+
+- **Do not fabricate facts, statistics, financial data, market research, or citations.** If you do not have reliable information, say so explicitly.
+- **Do not soften material criticism or gaps to provide reassurance.** State significant analytical weaknesses directly.
+- **Do not praise the proposal merely to balance criticism.** Assess underlying merits independently.
+- **Distinguish explicitly between known facts, assumptions, estimates, inferences, and speculation.** Do not present guesses as facts.
+- **Do not assume memory of this company's history or past performance.** Evaluate only on information supplied in this prompt.
+- **Maintain neutral third-person framing.** Your role is to identify risks and analytical gaps, not to support or oppose the expansion on ego grounds.
+
+---
+
+**Analysis complete. Before moving forward, the decision-maker should ensure that answers to the "Missing Critical Information" section are verified independently and that financial modeling explicitly tests the load-bearing assumptions identified above.**

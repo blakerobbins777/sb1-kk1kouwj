@@ -1,0 +1,754 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Theme: Neon (default) — ELECTRIC & HIGH CONTRAST ──────────── */
+:root,
+[data-theme="neon"] {
+  --color-primary: #00E5FF;
+  --color-primary-glow: rgba(0, 229, 255, 0.6);
+  --color-secondary: #B030FF;
+  --color-accent: #39FF14;
+  --color-accent-glow: rgba(57, 255, 20, 0.55);
+  --color-bg: #0A0A0F;
+  --color-bg-surface: #13131C;
+  --color-bg-elevated: #1C1C2A;
+  --color-text: #F0F0FF;
+  --color-text-secondary: #B8B8D8;
+  --color-text-muted: #7070A0;
+  --color-border: rgba(0, 229, 255, 0.18);
+  --color-border-subtle: rgba(0, 229, 255, 0.08);
+  --color-success: #39FF14;
+  --color-warning: #FFB800;
+  --color-error: #FF3B3B;
+}
+
+/* ── Mode neon identity — mode-driven accent tokens ─────────────── */
+/* Each mode sets --mode-color / --mode-glow / --mode-bg-soft. The
+   neon utilities below reference these tokens so the entire accent
+   system shifts color when the active mode changes. */
+[data-mode="prompt"] {
+  --mode-color: #00C8FF;
+  --mode-glow: rgba(0, 200, 255, 0.45);
+  --mode-bg-soft: rgba(0, 200, 255, 0.12);
+  --mode-border-soft: rgba(0, 200, 255, 0.30);
+}
+[data-mode="writing"] {
+  --mode-color: #39FF14;
+  --mode-glow: rgba(57, 255, 20, 0.45);
+  --mode-bg-soft: rgba(57, 255, 20, 0.12);
+  --mode-border-soft: rgba(57, 255, 20, 0.30);
+}
+[data-mode="code"] {
+  --mode-color: #FFB800;
+  --mode-glow: rgba(255, 184, 0, 0.45);
+  --mode-bg-soft: rgba(255, 184, 0, 0.12);
+  --mode-border-soft: rgba(255, 184, 0, 0.30);
+}
+[data-mode="reverse"] {
+  --mode-color: #FF2D78;
+  --mode-glow: rgba(255, 45, 120, 0.45);
+  --mode-bg-soft: rgba(255, 45, 120, 0.12);
+  --mode-border-soft: rgba(255, 45, 120, 0.30);
+}
+[data-mode="truth"] {
+  --mode-color: #A855F7;
+  --mode-glow: rgba(168, 85, 247, 0.50);
+  --mode-bg-soft: rgba(168, 85, 247, 0.12);
+  --mode-border-soft: rgba(168, 85, 247, 0.30);
+}
+
+/* ── Theme: Dark — Pure Grayscale ──────────────────────────────── */
+[data-theme="dark"] {
+  --color-primary: #E0E0E0;
+  --color-primary-glow: rgba(224, 224, 224, 0.12);
+  --color-secondary: #888888;
+  --color-accent: #AAAAAA;
+  --color-accent-glow: rgba(170, 170, 170, 0.12);
+  --color-bg: #0A0A0A;
+  --color-bg-surface: #141414;
+  --color-bg-elevated: #1E1E1E;
+  --color-text: #D4D4D4;
+  --color-text-secondary: #888888;
+  --color-text-muted: #555555;
+  --color-border: #282828;
+  --color-border-subtle: #1C1C1C;
+  --color-success: #5AE87B;
+  --color-warning: #E8B85A;
+  --color-error: #E85A5A;
+}
+
+/* ── Theme: Light — Soft Blue Palette ──────────────────────────── */
+[data-theme="light"] {
+  --color-primary: #2563EB;
+  --color-primary-glow: rgba(37, 99, 235, 0.18);
+  --color-secondary: #0D7377;
+  --color-accent: #0891B2;
+  --color-accent-glow: rgba(8, 145, 178, 0.18);
+  --color-bg: #F5F4F0;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-elevated: #EEF0F4;
+  --color-text: #111827;
+  --color-text-secondary: #4B5563;
+  --color-text-muted: #9CA3AF;
+  --color-border: #E5E7EB;
+  --color-border-subtle: #F3F4F6;
+  --color-success: #16A34A;
+  --color-warning: #D97706;
+  --color-error: #DC2626;
+}
+
+/* ── Base ───────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'DM Mono', monospace;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Scrollbar — Neon styled ────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 229, 255, 0.25);
+  border-radius: 2px;
+}
+[data-theme="dark"] ::-webkit-scrollbar-thumb,
+[data-theme="light"] ::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 229, 255, 0.5);
+}
+
+/* ── No-scrollbar utility ────────────────────────────────────────── */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ── Scroll indicator bounce animation ─────────────────────────── */
+@keyframes scroll-bounce {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(6px); }
+  100% { transform: translateY(0); }
+}
+
+/* ── Tab scroll hint animation ──────────────────────────────────── */
+@keyframes hint-scroll {
+  0%   { transform: translateY(-50%) translateX(0);   opacity: 0.65; }
+  50%  { transform: translateY(-50%) translateX(4px); opacity: 1;    }
+  100% { transform: translateY(-50%) translateX(0);   opacity: 0.65; }
+}
+.tab-scroll-hint {
+  animation: hint-scroll 1.8s ease-in-out infinite;
+}
+
+/* ── Selection ──────────────────────────────────────────────────── */
+::selection {
+  background: rgba(0, 229, 255, 0.35);
+  color: #fff;
+}
+
+/* ── Focus ring ─────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 1.5px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ── Textarea / Input resets ────────────────────────────────────── */
+textarea { resize: none; }
+input, textarea, select, button { font-family: inherit; }
+
+/* ════════════════════════════════════════════════════════════════
+   NEON GLOW UTILITIES — ELECTRIC INTENSITY
+   ════════════════════════════════════════════════════════════════ */
+
+/* Glow text — bright cyan text shadow */
+[data-theme="neon"] .glow-text {
+  text-shadow: 0 0 8px rgba(0, 229, 255, 0.9), 0 0 20px rgba(0, 229, 255, 0.5);
+}
+
+/* Glow accent — green neon */
+[data-theme="neon"] .glow-accent {
+  box-shadow: 0 0 0 1px #39FF14,
+              0 0 12px rgba(57, 255, 20, 0.7),
+              0 0 24px rgba(57, 255, 20, 0.3);
+}
+
+/* ── Primary CTA button — mode-tinted glow ─────────────────────── */
+/* Gradient stays multi-color for brand identity; glow adopts mode color. */
+[data-theme="neon"] .btn-neon-primary {
+  background: linear-gradient(135deg, #00E5FF, #B030FF, #FF2D78, #39FF14, #FF6B35, #00E5FF);
+  background-size: 300% 300%;
+  color: #000 !important;
+  font-weight: 700;
+  box-shadow: 0 0 18px var(--mode-glow),
+              0 0 18px rgba(176, 48, 255, 0.4),
+              0 0 18px rgba(255, 45, 120, 0.3);
+  transition: box-shadow 0.3s ease, transform 0.15s ease;
+}
+[data-theme="neon"] .btn-neon-primary:hover:not(:disabled) {
+  animation: gradient-shift 6s ease infinite;
+}
+[data-theme="neon"] .btn-neon-primary:hover:not(:disabled) {
+  box-shadow: 0 0 30px var(--mode-glow),
+              0 0 25px rgba(176, 48, 255, 0.7),
+              0 0 25px rgba(255, 45, 120, 0.5);
+  transform: scale(1.015);
+}
+[data-theme="neon"] .btn-neon-primary:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+/* ── Secondary button — vibrant purple ──────────────────────────── */
+[data-theme="neon"] .btn-neon-secondary {
+  background: rgba(176, 48, 255, 0.18);
+  border-color: rgba(176, 48, 255, 0.6) !important;
+  color: #CC66FF !important;
+  font-weight: 600;
+  transition: box-shadow 0.2s ease, background 0.2s ease;
+}
+[data-theme="neon"] .btn-neon-secondary:hover:not(:disabled) {
+  box-shadow: 0 0 18px rgba(176, 48, 255, 0.65),
+              0 0 36px rgba(176, 48, 255, 0.3);
+  background: rgba(176, 48, 255, 0.28);
+}
+
+/* ── Save button — mode-tinted bordered ─────────────────────────── */
+[data-theme="neon"] .btn-neon-save {
+  background: var(--mode-bg-soft);
+  border-color: var(--mode-border-soft) !important;
+  color: var(--mode-color) !important;
+  font-weight: 600;
+  transition: box-shadow 0.3s ease, background 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+[data-theme="neon"] .btn-neon-save:hover:not(:disabled) {
+  box-shadow: 0 0 18px var(--mode-glow),
+              0 0 36px var(--mode-glow);
+  background: var(--mode-bg-soft);
+}
+
+/* ── Copy button hover — full-saturated mode fill, high-contrast fg ── */
+/* Neon: solid mode-color background + mode glow. Light: solid mode-color
+   fill, no heavy glow. Dark: unchanged (neutral). Foreground is chosen per
+   mode for contrast: dark on bright fills (cyan/green/amber), white on
+   pink/purple. */
+[data-theme="neon"] .btn-neon-copy:hover:not(:disabled) {
+  border-color: var(--mode-color) !important;
+  color: #0A0A12 !important;
+  background: var(--mode-color) !important;
+  box-shadow: 0 0 14px var(--mode-glow), 0 0 28px var(--mode-glow);
+}
+[data-theme="neon"][data-mode="reverse"] .btn-neon-copy:hover:not(:disabled),
+[data-theme="neon"][data-mode="truth"] .btn-neon-copy:hover:not(:disabled) {
+  color: #FFFFFF !important;
+}
+[data-theme="light"] .btn-neon-copy:hover:not(:disabled) {
+  border-color: var(--mode-color) !important;
+  color: #0A0A12 !important;
+  background: var(--mode-color) !important;
+}
+[data-theme="light"][data-mode="reverse"] .btn-neon-copy:hover:not(:disabled),
+[data-theme="light"][data-mode="truth"] .btn-neon-copy:hover:not(:disabled) {
+  color: #FFFFFF !important;
+}
+[data-theme="light"][data-mode="writing"] .btn-neon-copy:hover:not(:disabled),
+[data-theme="light"][data-mode="code"] .btn-neon-copy:hover:not(:disabled) {
+  color: #0A0A12 !important;
+}
+
+/* ── Active mode pill ────────────────────────────────────────────── */
+[data-theme="neon"] .mode-active {
+  box-shadow: 0 0 10px var(--mode-glow),
+              0 0 20px var(--mode-glow);
+}
+
+/* ── Logo icon glow ─────────────────────────────────────────────── */
+[data-theme="neon"] .logo-glow {
+  box-shadow: 0 0 16px var(--mode-glow),
+              0 0 32px var(--mode-glow);
+}
+
+/* ── Result header text glow ────────────────────────────────────── */
+[data-theme="neon"] .result-header-glow {
+  text-shadow: 0 0 8px var(--mode-glow), 0 0 20px var(--mode-glow);
+}
+
+/* ── Input focus glow — mode-tinted ──────────────────────────────── */
+[data-theme="neon"] .neon-input:focus {
+  border-color: var(--mode-color) !important;
+  box-shadow: 0 0 0 3px var(--mode-bg-soft),
+              0 0 16px var(--mode-glow);
+  background-color: var(--color-bg-elevated) !important;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+[data-theme="dark"] .neon-input:focus,
+[data-theme="light"] .neon-input:focus {
+  border-color: var(--mode-color) !important;
+  box-shadow: 0 0 0 3px var(--mode-bg-soft);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ── Textarea wrapper — persistent mode-tinted illumination ──────── */
+/* Always lit in the active mode color; focus modestly intensifies it. */
+[data-theme="neon"] .neon-textarea-wrap {
+  border-color: var(--mode-border-soft) !important;
+  box-shadow: 0 0 0 1px var(--mode-bg-soft),
+              0 0 16px var(--mode-glow);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+[data-theme="neon"] .neon-textarea-wrap.focused {
+  border-color: var(--mode-color) !important;
+  box-shadow: 0 0 0 1px var(--mode-glow),
+              0 0 28px var(--mode-glow);
+}
+[data-theme="dark"] .neon-textarea-wrap {
+  border-color: var(--mode-border-soft) !important;
+  box-shadow: 0 0 0 1px var(--mode-bg-soft),
+              0 0 10px var(--mode-glow);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+[data-theme="dark"] .neon-textarea-wrap.focused {
+  border-color: var(--mode-color) !important;
+  box-shadow: 0 0 0 1px var(--mode-border-soft),
+              0 0 18px var(--mode-glow);
+}
+[data-theme="light"] .neon-textarea-wrap {
+  border-color: var(--mode-border-soft) !important;
+  box-shadow: 0 0 0 1px var(--mode-bg-soft);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+[data-theme="light"] .neon-textarea-wrap.focused {
+  border-color: var(--mode-color) !important;
+  box-shadow: 0 0 0 1px var(--mode-border-soft),
+              0 0 12px var(--mode-glow);
+}
+
+/* ── Voice listening state — mode-tinted pulse ───────────────────── */
+.neon-textarea-wrap.voice-listening {
+  border-color: var(--mode-color) !important;
+  animation: voice-pulse 2s ease-in-out infinite;
+}
+@keyframes voice-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 1px var(--mode-color),
+                0 0 12px var(--mode-glow);
+  }
+  50% {
+    box-shadow: 0 0 0 2px var(--mode-color),
+                0 0 24px var(--mode-glow);
+  }
+}
+
+/* ── Dictate pill control ────────────────────────────────────────── */
+.dictate-pill {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Idle state */
+[data-theme="neon"] .dictate-pill--idle,
+[data-theme="dark"] .dictate-pill--idle {
+  color: var(--mode-color);
+  border-color: var(--mode-color);
+  background: var(--mode-bg-soft);
+  box-shadow: 0 0 10px var(--mode-glow);
+}
+[data-theme="neon"] .dictate-pill--idle:hover,
+[data-theme="dark"] .dictate-pill--idle:hover {
+  box-shadow: 0 0 18px var(--mode-glow);
+  filter: brightness(1.1);
+}
+[data-theme="light"] .dictate-pill--idle {
+  color: var(--mode-color);
+  border-color: var(--mode-color);
+  background: var(--mode-bg-soft);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+[data-theme="light"] .dictate-pill--idle:hover {
+  box-shadow: 0 0 10px var(--mode-glow), 0 1px 4px rgba(0,0,0,0.08);
+}
+
+/* Listening state — mode color, not error red */
+[data-theme="neon"] .dictate-pill--listening,
+[data-theme="dark"] .dictate-pill--listening {
+  color: var(--mode-color);
+  border-color: var(--mode-color);
+  background: var(--mode-bg-soft);
+  animation: dictate-pill-pulse 1.5s ease-in-out infinite;
+}
+[data-theme="light"] .dictate-pill--listening {
+  color: var(--mode-color);
+  border-color: var(--mode-color);
+  background: var(--mode-bg-soft);
+  animation: dictate-pill-pulse-light 1.5s ease-in-out infinite;
+}
+@keyframes dictate-pill-pulse {
+  0%, 100% { box-shadow: 0 0 8px var(--mode-glow); }
+  50%       { box-shadow: 0 0 20px var(--mode-glow), 0 0 36px var(--mode-glow); }
+}
+@keyframes dictate-pill-pulse-light {
+  0%, 100% { box-shadow: 0 0 4px var(--mode-glow), 0 1px 4px rgba(0,0,0,0.08); }
+  50%       { box-shadow: 0 0 12px var(--mode-glow), 0 1px 6px rgba(0,0,0,0.1); }
+}
+
+/* Listening dot for mobile (small screens where text is hidden) */
+.dictate-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: dictate-dot-blink 1s ease-in-out infinite;
+}
+@keyframes dictate-dot-blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+/* Interim transcript */
+.dictate-interim { color: var(--mode-color); opacity: 0.75; }
+
+/* Mode-aware accent text ──────────────────────────────────────────── */
+/* Replaces hard-coded cyan accent typography with the active mode color. */
+.mode-accent {
+  color: var(--mode-color);
+  transition: color 0.3s ease;
+}
+.mode-accent-glow {
+  color: var(--mode-color);
+  text-shadow: 0 0 8px var(--mode-glow);
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+/* Light-theme legibility: electric green and amber read poorly on white
+   backgrounds, so darken them slightly while preserving mode identity. */
+[data-theme="light"][data-mode="writing"] .mode-accent,
+[data-theme="light"][data-mode="writing"] .mode-accent-glow {
+  color: #1B8A0A;
+  text-shadow: none;
+}
+[data-theme="light"][data-mode="code"] .mode-accent,
+[data-theme="light"][data-mode="code"] .mode-accent-glow {
+  color: #B07A00;
+  text-shadow: none;
+}
+
+/* ── Selected prompt item — mode-tinted ──────────────────────────── */
+[data-theme="neon"] .prompt-selected {
+  border-color: var(--mode-border-soft) !important;
+  box-shadow: 0 0 12px var(--mode-glow);
+  background-color: var(--mode-bg-soft) !important;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+[data-theme="dark"] .prompt-selected,
+[data-theme="light"] .prompt-selected {
+  border-color: var(--mode-border-soft) !important;
+  background-color: var(--mode-bg-soft) !important;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+/* ── Streaming badge — mode-tinted ───────────────────────────────── */
+[data-theme="neon"] .streaming-badge {
+  background: var(--mode-bg-soft);
+  border-color: var(--mode-border-soft) !important;
+  box-shadow: 0 0 10px var(--mode-glow);
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ── New prompt button — gradient border (animates on hover only) ─── */
+/* Static gradient at rest to avoid continuous background-position repaints;
+   animation engages only on hover for a brief, GPU-cheap interaction. */
+[data-theme="neon"] .new-prompt-btn-wrap {
+  padding: 2px;
+  background: linear-gradient(90deg, var(--mode-color), #B030FF, #FF2D78, #39FF14, var(--mode-color));
+  background-size: 300% 100%;
+  border-radius: 0.5rem;
+  transition: box-shadow 0.3s ease, transform 0.15s ease, background 0.3s ease;
+}
+[data-theme="neon"] .new-prompt-btn-wrap:hover {
+  animation: gradient-border-animate 4s linear infinite;
+}
+[data-theme="neon"] .new-prompt-btn-wrap:hover {
+  box-shadow: 0 0 20px var(--mode-glow),
+              0 0 15px rgba(176, 48, 255, 0.5),
+              0 0 15px rgba(255, 45, 120, 0.4);
+  transform: scale(1.02);
+}
+[data-theme="neon"] .new-prompt-btn {
+  background: var(--color-bg-surface);
+  border-radius: 0.375rem;
+  color: #F0F0FF !important;
+  font-weight: 600;
+  transition: background 0.2s ease;
+  border: none !important;
+}
+[data-theme="neon"] .new-prompt-btn:hover {
+  background: var(--color-bg-elevated);
+}
+
+/* Non-neon fallback */
+[data-theme="dark"] .new-prompt-btn,
+[data-theme="light"] .new-prompt-btn {
+  background: rgba(0,0,0,0.05);
+  border-color: var(--color-border) !important;
+  color: var(--color-primary) !important;
+  transition: box-shadow 0.2s ease, background 0.2s ease;
+}
+[data-theme="dark"] .new-prompt-btn:hover,
+[data-theme="light"] .new-prompt-btn:hover {
+  background: rgba(0,0,0,0.08);
+}
+
+/* ── Template use button — mode-tinted ───────────────────────────── */
+[data-theme="neon"] .template-use-btn {
+  color: var(--mode-color) !important;
+  transition: color 0.3s ease;
+}
+[data-theme="neon"] .template-use-btn:hover {
+  text-shadow: 0 0 8px var(--mode-glow);
+}
+
+/* ── Active tab glow — mode-tinted ───────────────────────────────── */
+[data-theme="neon"] .tab-active-glow {
+  text-shadow: 0 0 8px var(--mode-glow);
+  transition: text-shadow 0.3s ease;
+}
+
+/* ── Brand gradient text ────────────────────────────────────────── */
+[data-theme="neon"] .gradient-brand {
+  background: linear-gradient(135deg, #00E5FF 0%, #B030FF 40%, #FF2D78 70%, #39FF14 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 6px rgba(0, 229, 255, 0.4));
+}
+
+/* ── Settings theme card active — mode-tinted ───────────────────── */
+[data-theme="neon"] .glow-border {
+  box-shadow: 0 0 0 1px var(--mode-color),
+              0 0 16px var(--mode-glow),
+              0 0 32px var(--mode-glow);
+  transition: box-shadow 0.3s ease;
+}
+
+/* ── Range input thumb — mode-tinted ──────────────────────────────── */
+[data-theme="neon"] input[type="range"] {
+  accent-color: var(--mode-color);
+}
+[data-theme="neon"] input[type="range"]::-webkit-slider-thumb {
+  box-shadow: 0 0 8px var(--mode-glow);
+}
+
+/* ── Cursor blink ───────────────────────────────────────────────── */
+.cursor-blink::after {
+  content: '▋';
+  display: inline;
+  animation: blink 0.9s step-end infinite;
+  color: var(--color-primary);
+  margin-left: 1px;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* ── Smooth theme transitions ───────────────────────────────────── */
+.theme-transition,
+.theme-transition * {
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+/* ── Platform badge gradient ────────────────────────────────────── */
+.platform-gradient {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+}
+
+/* ── Neon sidebar border — mode-tinted ───────────────────────────── */
+[data-theme="neon"] .neon-sidebar-border {
+  border-right-color: var(--mode-border-soft);
+  transition: border-color 0.3s ease;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   MULTI-COLOR GRADIENT ANIMATIONS
+   ══════════════════════════════════════════════════════════════════ */
+
+@keyframes gradient-shift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes gradient-border-animate {
+  0%   { background-position: 0% center; }
+  50%  { background-position: 100% center; }
+  100% { background-position: 0% center; }
+}
+
+/* ── Mode button color variants ─────────────────────────────────── */
+[data-theme="neon"] .mode-btn-cyan.active {
+  background: #00E5FF;
+  color: #000;
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.7), 0 0 24px rgba(0, 229, 255, 0.35);
+}
+[data-theme="neon"] .mode-btn-cyan:not(.active):hover {
+  color: #00E5FF;
+  background: rgba(0, 229, 255, 0.1);
+}
+
+[data-theme="neon"] .mode-btn-purple.active {
+  background: #B030FF;
+  color: #000;
+  box-shadow: 0 0 12px rgba(176, 48, 255, 0.7), 0 0 24px rgba(176, 48, 255, 0.35);
+}
+[data-theme="neon"] .mode-btn-purple:not(.active):hover {
+  color: #CC66FF;
+  background: rgba(176, 48, 255, 0.1);
+}
+
+[data-theme="neon"] .mode-btn-pink.active {
+  background: #FF2D78;
+  color: #000;
+  box-shadow: 0 0 12px rgba(255, 45, 120, 0.7), 0 0 24px rgba(255, 45, 120, 0.35);
+}
+[data-theme="neon"] .mode-btn-pink:not(.active):hover {
+  color: #FF2D78;
+  background: rgba(255, 45, 120, 0.1);
+}
+
+[data-theme="neon"] .mode-btn-green.active {
+  background: #39FF14;
+  color: #000;
+  box-shadow: 0 0 12px rgba(57, 255, 20, 0.7), 0 0 24px rgba(57, 255, 20, 0.35);
+}
+[data-theme="neon"] .mode-btn-green:not(.active):hover {
+  color: #39FF14;
+  background: rgba(57, 255, 20, 0.1);
+}
+
+/* ── Legal prose ────────────────────────────────────────────────── */
+.legal-prose p {
+  font-size: 0.8125rem;
+  line-height: 1.75;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.85rem;
+}
+.legal-prose p:last-child {
+  margin-bottom: 0;
+}
+.legal-prose ul, .legal-prose ol {
+  margin: 0.5rem 0 0.85rem 0;
+  padding-left: 1.25rem;
+  color: var(--color-text-secondary);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+.legal-prose li {
+  margin-bottom: 0.35rem;
+}
+.legal-prose strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+.legal-prose h4 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin: 1rem 0 0.4rem 0;
+}
+.legal-prose a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.legal-prose a:hover {
+  opacity: 0.8;
+}
+@keyframes template-shimmer-sweep {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.templates-shimmer {
+  background: linear-gradient(
+    90deg,
+    #00C8FF 0%,
+    #00C8FF 35%,
+    #39FF14 50%,
+    #FFFFFF 55%,
+    #00C8FF 70%,
+    #00C8FF 100%
+  );
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: template-shimmer-sweep 6s linear infinite;
+  text-shadow: 0 0 10px rgba(0, 200, 255, 0.25);
+}
+
+.templates-glow {
+  box-shadow: 0 0 20px rgba(0, 200, 255, 0.15);
+  border-radius: 8px;
+}
+
+.legal-prose .sub-section {
+  margin-top: 0.85rem;
+  padding-left: 0.85rem;
+  border-left: 2px solid rgba(0, 229, 255, 0.15);
+}
+
+/* ── Mobile single-scroll wrappers ──────────────────────────────── */
+/* Desktop: bounded containers so components scroll internally.
+   Mobile:  no height constraint — main page scroll handles everything,
+            preventing multiple simultaneous scroll indicators. */
+.pb-wrapper {
+  overflow: hidden;
+  height: max(260px, calc(100svh - 130px));
+}
+.er-wrapper {
+  overflow: hidden;
+  height: max(300px, calc(65svh - 38px));
+}
+@media (max-width: 767px) {
+  .pb-wrapper,
+  .er-wrapper {
+    overflow: visible;
+    height: auto;
+  }
+}
